@@ -1,0 +1,28 @@
+body, h1, p {
+    margin: 0;
+}
+
+p {
+    color: pink;
+}
+
+
+header {
+    padding: 5% 10%;
+    width: 100%;
+    background-color: black;
+    color: white;
+    min-height: 50vh;
+    text-align: justify;
+}
+
+ul {
+    padding: 0;
+}
+
+main {
+    width: 20%;
+    background-color: lightblue;
+    text-align: center;
+    margin: 0 auto;
+}
